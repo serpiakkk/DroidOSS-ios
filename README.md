@@ -20,4 +20,6 @@ El formato UDP se ha comparado con el código Android y C# original. El proyecto
 
 ## Licencia
 
-GPL-3.0. Basado en droidOSS de kakashi812 y sus colaboradores. Consulta LICENSE.
+GPL-3.0. Consulta LICENSE.
+
+Créditos al proyecto original [droidOSS](https://github.com/kakashi812/droidOSS), de kakashi812 y sus colaboradores. El código original también acredita a Ishan. Este repositorio contiene un port independiente para iOS en SwiftUI.
